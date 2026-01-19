@@ -1,0 +1,94 @@
+.game-info {
+  display: flex;
+  flex-direction: column;
+  height: 100%; /* Faz o painel ocupar a altura disponível */
+  background-color: #ffffff;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  width: 320px;
+  align-self: stretch;
+}
+
+.players-list h3, .messages-log h3 {
+  margin-top: 0;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 0.5rem;
+  margin-bottom: 1rem;
+  color: #00796b;
+  font-family: 'Fredoka One', cursive;
+}
+
+.players-list ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.player-item {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  font-size: 1rem;
+}
+
+.player-color-indicator {
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  border: 1px solid rgba(0,0,0,0.1);
+}
+
+.player-name {
+  font-weight: 600;
+  flex-grow: 1;
+}
+
+.player-position {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.messages-log {
+  flex-grow: 1; /* Faz o log ocupar o espaço restante */
+  display: flex;
+  flex-direction: column;
+  min-height: 150px; /* Altura mínima */
+  overflow: hidden; /* Garante que este container não cresça além do seu espaço flex */
+}
+
+.messages-container {
+  overflow-y: auto;
+  background-color: #f8f9fa;
+  border: 1px solid #e9ecef;
+  border-radius: 8px;
+  padding: 0.8rem;
+  font-size: 0.9rem;
+  color: #495057;
+}
+
+.messages-container p {
+  margin: 0 0 0.5rem 0;
+  padding: 0;
+}
+
+.dice-area {
+  margin-top: auto; /* Empurra a área do dado para o fundo */
+  padding-top: 1.5rem;
+  border-top: 2px solid #eee;
+  text-align: center;
+}
+
+.turn-indicator {
+  font-size: 1.3rem;
+  font-weight: 700;
+  padding: 0.5rem;
+  border-radius: 8px;
+  color: #00796b;
+  margin-bottom: 1rem;
+  font-family: 'Fredoka One', cursive;
+}

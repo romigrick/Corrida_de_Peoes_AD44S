@@ -1,0 +1,47 @@
+.board-svg {
+  background-color: #cffafe; /* Azul céu bem claro */
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.svg-path {
+  stroke: none; /* O caminho em si não é mais visível, as células formam o caminho */
+}
+
+.board-cell-svg {
+  stroke: #6b7280;
+  stroke-width: 1px;
+  transition: all 0.2s ease;
+}
+
+/* Ciclo de cores para as células */
+.board-cell-svg:nth-child(4n + 1) { fill: #93c5fd; } /* Azul */
+.board-cell-svg:nth-child(4n + 2) { fill: #fde047; } /* Amarelo */
+.board-cell-svg:nth-child(4n + 3) { fill: #a7f3d0; } /* Verde */
+.board-cell-svg:nth-child(4n + 4) { fill: #fda4af; } /* Vermelho */
+
+
+.board-cell-svg.special-up {
+  fill: #6ee7b7;
+  stroke: #10b981;
+  stroke-width: 3px;
+}
+
+.board-cell-svg.special-down {
+  fill: #fca5a5;
+  stroke: #ef4444;
+  stroke-width: 3px;
+}
+
+.cell-number-svg {
+  font-family: 'Fredoka One', cursive;
+  font-size: 16px;
+  font-weight: 400;
+  fill: #4b5563;
+}
+
+.cell-text-svg {
+  font-size: 10px;
+  font-weight: 600;
+  fill: #1f2937;
+}

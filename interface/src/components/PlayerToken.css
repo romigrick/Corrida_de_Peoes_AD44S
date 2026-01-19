@@ -1,0 +1,5 @@
+.player-token-svg {
+  /* A transição foi removida para permitir a animação de "pulo" via JavaScript */
+  pointer-events: none;
+  filter: drop-shadow(3px 3px 5px rgba(0,0,0,0.3));
+}
